@@ -1,0 +1,197 @@
+{
+  "ideas": [
+    {
+      "id": "1",
+      "title": "Sistema de IA para Análise Preditiva de Dados",
+      "description": "Implementar machine learning para prever tendências de mercado e comportamento de clientes usando big data analytics.",
+      "author": "Ana Silva",
+      "authorRole": "Data Scientist - Equipe de IA",
+      "date": "2024-01-15",
+      "status": "Em colaboração",
+      "tags": ["IA", "Machine Learning", "Analytics", "Big Data"],
+      "likes": 23,
+      "comments": [
+        {
+          "id": 1,
+          "author": "Pedro Ferreira",
+          "content": "Excelente proposta! Já temos casos de uso similares no projeto Alpha. Podemos fazer uma PoC integrada.",
+          "date": "2024-01-16",
+          "likes": 5
+        },
+        {
+          "id": 2,
+          "author": "Julia Oliveira",
+          "content": "Concordo! Sugiro integrar com nossa API de dados para maior eficiência na implementação.",
+          "date": "2024-01-16",
+          "likes": 3
+        }
+      ],
+      "alignment": "high",
+      "category": "Tecnologia",
+      "impact": "Alto",
+      "difficulty": "Difícil",
+      "liked": false,
+      "bookmarked": true,
+      "following": true,
+      "unidadeResponsavel": "Equipe de IA"
+    },
+    {
+      "id": "2",
+      "title": "Plataforma de Automação de Processos (RPA)",
+      "description": "Desenvolver bots inteligentes para automatizar tarefas repetitivas e aumentar a produtividade das equipes.",
+      "author": "Carlos Santos",
+      "authorRole": "Engenheiro de Software - DevOps",
+      "date": "2024-01-12",
+      "status": "Em avaliação",
+      "tags": ["RPA", "Automação", "Produtividade", "Bots"],
+      "likes": 15,
+      "comments": [],
+      "alignment": "high",
+      "category": "Eficiência",
+      "impact": "Alto",
+      "difficulty": "Médio",
+      "liked": true,
+      "bookmarked": false,
+      "following": false
+    },
+    {
+      "id": "3",
+      "title": "Dashboard Interativo com Realidade Aumentada",
+      "description": "Interface AR para visualização de dados complexos em tempo real, permitindo interação gestual e colaboração remota.",
+      "author": "Marina Costa",
+      "authorRole": "UX Designer - Innovation Team",
+      "date": "2024-01-10",
+      "status": "Nova",
+      "tags": ["AR", "Dashboard", "UX", "Colaboração"],
+      "likes": 12,
+      "comments": [],
+      "alignment": "medium",
+      "category": "Interface",
+      "impact": "Médio",
+      "difficulty": "Difícil",
+      "liked": false,
+      "bookmarked": false,
+      "following": false
+    },
+    {
+      "id": "4",
+      "title": "Blockchain para Segurança de Dados",
+      "description": "Implementar blockchain para garantir integridade e rastreabilidade de dados sensíveis dos clientes.",
+      "author": "Roberto Almeida",
+      "authorRole": "Arquiteto de Soluções - Security",
+      "date": "2024-01-08",
+      "status": "Implementada",
+      "tags": ["Blockchain", "Segurança", "Dados", "Criptografia"],
+      "likes": 34,
+      "comments": [],
+      "alignment": "high",
+      "category": "Segurança",
+      "impact": "Alto",
+      "difficulty": "Difícil",
+      "liked": true,
+      "bookmarked": true,
+      "following": true,
+      "unidadeResponsavel": "DevOps"
+    },
+    {
+      "id": "5",
+      "title": "Chatbot com Processamento de Linguagem Natural",
+      "description": "Bot inteligente para suporte técnico 24/7 usando NLP avançado e integração com base de conhecimento.",
+      "author": "Fernanda Rocha",
+      "authorRole": "Engenheira de IA - NLP Team",
+      "date": "2024-01-05",
+      "status": "Em avaliação",
+      "tags": ["NLP", "Chatbot", "Suporte", "IA"],
+      "likes": 18,
+      "comments": [],
+      "alignment": "medium",
+      "category": "Atendimento",
+      "impact": "Médio",
+      "difficulty": "Médio",
+      "liked": false,
+      "bookmarked": false,
+      "following": false
+    },
+    {
+      "id": "704e",
+      "title": "Teste",
+      "description": "teste",
+      "author": "Você",
+      "authorRole": "Servidor X - Sua Unidade",
+      "date": "2025-12-10",
+      "status": "Nova",
+      "tags": ["Nova Ideia", "Inovação"],
+      "likes": 0,
+      "comments": [],
+      "alignment": "medium",
+      "category": "Geral",
+      "impact": "Médio",
+      "difficulty": "Médio",
+      "liked": false,
+      "bookmarked": false,
+      "following": true
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Yuri Blanke",
+      "email": "yuri.blanke@l3.com.br",
+      "departamento": "Produtos de IA"
+    },
+    {
+      "id": 2,
+      "name": "Ana Silva",
+      "email": "ana.silva@l3.com.br",
+      "departamento": "Recursos Humanos"
+    },
+    {
+      "id": 3,
+      "name": "Carlos Santos",
+      "email": "carlos.santos@l3.com.br",
+      "departamento": "DevOps"
+    },
+    {
+      "id": 4,
+      "name": "Julia Oliveira",
+      "email": "julia.oliveira@l3.com.br",
+      "departamento": "Financeiro"
+    },
+    {
+      "id": 5,
+      "name": "Pedro Ferreira",
+      "email": "pedro.ferreira@l3.com.br",
+      "departamento": "Jurídico"
+    },
+    {
+      "id": 6,
+      "name": "Mariana Costa",
+      "email": "mariana.costa@l3.com.br",
+      "departamento": "Marketing"
+    },
+    {
+      "id": 7,
+      "name": "Rafael Lima",
+      "email": "rafael.lima@l3.com.br",
+      "departamento": "TI"
+    },
+    {
+      "id": 8,
+      "name": "Fernanda Souza",
+      "email": "fernanda.souza@l3.com.br",
+      "departamento": "Operações"
+    },
+    {
+      "id": 9,
+      "name": "Lucas Rocha",
+      "email": "lucas.rocha@l3.com.br",
+      "departamento": "Inovação"
+    },
+    {
+      "id": 10,
+      "name": "Bruna Martins",
+      "email": "bruna.martins@l3.com.br",
+      "departamento": "Projetos"
+    }
+  ]
+}
